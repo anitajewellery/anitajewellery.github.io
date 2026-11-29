@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://anitajewellery.github.io/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -31,13 +31,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://anitajewellery.github.io/?p=AJ-095562</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://anitajewellery.github.io/?p=AJ-438200</loc>
     <lastmod>2026-11-23</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://anitajewellery.github.io/?p=AJ-872564</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -48,6 +53,11 @@
   <url>
     <loc>https://anitajewellery.github.io/?p=AJ-607952</loc>
     <lastmod>2026-11-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://anitajewellery.github.io/?p=AJ-736675</loc>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
